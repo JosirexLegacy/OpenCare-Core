@@ -2,13 +2,13 @@
 
 A comprehensive health informatics platform backend built with Django, designed specifically for healthcare management in Africa.
 
-## 🏥 Project Overview
+## Project Overview
 
 OpenCare-Africa is a robust, scalable backend system for managing healthcare operations, patient records, health worker management, and health facility operations. The system is built with modern Django practices and includes comprehensive API endpoints for integration with frontend applications.
 
-## ✨ Features
+## Features
 
-### Core Functionality
+###Core Functionality
 - **User Management**: Comprehensive user roles and permissions for healthcare workers
 - **Patient Management**: Complete patient lifecycle management with medical history
 - **Health Facility Management**: Facility operations, services, and resource management
@@ -16,7 +16,7 @@ OpenCare-Africa is a robust, scalable backend system for managing healthcare ope
 - **Analytics & Reporting**: Health metrics, disease outbreak tracking, and performance analytics
 - **API-First Design**: RESTful API with OpenAPI/Swagger documentation
 
-### Technical Features
+###Technical Features
 - **Django 4.2+**: Modern Django with best practices
 - **PostgreSQL**: Robust database with healthcare-optimized schemas
 - **Redis**: Caching and session management
@@ -25,7 +25,7 @@ OpenCare-Africa is a robust, scalable backend system for managing healthcare ope
 - **JWT Authentication**: Secure API authentication
 - **Health Checks**: System monitoring and diagnostics
 
-## 🏗️ Architecture
+##Architecture
 
 ```
 OpenCare-Africa/
